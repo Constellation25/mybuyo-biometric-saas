@@ -1,0 +1,11 @@
+{
+  "node": "mybuyo-biometric-saas",
+  "repo": "Constellation25/mybuyo-biometric-saas",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/mybuyo-biometric-saas_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 11,
+  "ts": "2026-12-16T12:58:17Z"
+}
